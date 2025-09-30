@@ -1,0 +1,18 @@
+{
+  "name": "duora",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix duora-app run start",
+    "android": "npm --prefix duora-app run android",
+    "ios": "npm --prefix duora-app run ios",
+    "web": "npm --prefix duora-app run web",
+    "install-app": "npm --prefix duora-app install"
+  },
+  "dependencies": {
+    "expo": "^54.0.10"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
